@@ -1,6 +1,6 @@
-## Horario de reuniones
+## Horario de reunion semanal
 
-**Lunes - 16**
+**Lunes - 8:00 p.m.**
 
 ## Backlog
 
