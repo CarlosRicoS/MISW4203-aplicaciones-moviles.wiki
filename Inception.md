@@ -15,6 +15,9 @@
 | HU07 | Crear un álbum                  | Como coleccionista quiero agregar un álbum al listado                   | Andres Ramirez | 
 | HU09 | Comentar un álbum               | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Andres Ramirez |
 
-### Semana 1
+## Semana 1
+Registro reunión grupal:
+* Fecha y hora: Marzo 26 de 2025 08:00PM - 10:00PM
+* Resumen de la reunión: Todos los integrantes del grupo estuvieron realizando revisión de la entrega de la semana 2, estuvimos discutiendo los detalles a tener en cuenta para el desarrollo de las historias de usuario. Carlos creó el repositorio, maqueta de la wiki, maqueta del proyecto. Entre todos los integrantes se escogieron las historias de usuario a trabajar y se definió un responsable para completar el detalle de cada una con criterio de aceptación y listado de tareas. También se generó un documento de figma y grupo para trabajar sobre el wireframe en el mismo archivo. Adicionalmente, se completó el registro y contrato del equipo en Coursera. Se acordó realizar una última reunión esta semana el sábado en la mañana a las 09:00AM para consolidar el avance de la entrega y enviarlo. 
 
-### Semana 2
+## Semana 2
