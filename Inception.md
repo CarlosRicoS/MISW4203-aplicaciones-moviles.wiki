@@ -15,3 +15,6 @@
 | HU07 | Crear un álbum                  | Como coleccionista quiero agregar un álbum al listado                   | Andres Ramirez | 
 | HU09 | Comentar un álbum               | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Andres Ramirez |
 
+## Semana 1
+
+## Semana 2
