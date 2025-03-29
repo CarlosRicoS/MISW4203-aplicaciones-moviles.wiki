@@ -12,8 +12,8 @@
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Angel Henao |
 | [HU05](HU05) | Consultar listado de coleccionistas        | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Carlos Rico |
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Carlos Rico |
-| HU07 | Crear un álbum                  | Como coleccionista quiero agregar un álbum al listado                   | Andres Ramirez | 
-| HU09 | Comentar un álbum               | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Andres Ramirez |
+| [HU07](HU07) | Crear un álbum                  | Como coleccionista quiero agregar un álbum al listado                   | Andres Ramirez | 
+| [HU09](HU09) | Comentar un álbum               | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Andres Ramirez |
 
 ## Semana 1
 Registro reunión grupal:
