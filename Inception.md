@@ -2,6 +2,9 @@
 
 **Lunes - 8:00 p.m. - 9:00 p.m.**
 
+## Wireframe - Figma
+https://www.figma.com/team_invite/redeem/pywvuP86tsyc1lxUlw0gjf
+
 ## Backlog
 
 | Id | Nombre | Descripcion | Responsable Wireframe |
