@@ -16,7 +16,7 @@
 
 ## Documentos
 
-[Documentos](https://uniandes-my.sharepoint.com/my?id=%2Fpersonal%2Fc%5Fricos%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicaiones%20m%C3%B3viles&login_hint=c%2Ericos%40uniandes%2Eedu%2Eco)
+[Documentos](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/EllO2_1v8YdDgADsLMzLaNIBe9qCZctVrhteYdAPlofMlw?e=ZNVlK1)
 
 [Figma](https://www.figma.com/team_invite/redeem/pywvuP86tsyc1lxUlw0gjf)
 
