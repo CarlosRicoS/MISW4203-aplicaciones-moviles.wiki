@@ -2,6 +2,10 @@
 
 **Lunes - 8:00 p.m. - 9:00 p.m.**
 
+## Acuerdos de equipo
+
+[Acuerdos de equipo](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ricos_uniandes_edu_co/Efb3JKack55CvB3UHbrQzhoBDgxbaRCQGO-ZujAk4je89A?e=n7o1pT)
+
 ## Wireframe - Figma
 https://www.figma.com/team_invite/redeem/pywvuP86tsyc1lxUlw0gjf
 
