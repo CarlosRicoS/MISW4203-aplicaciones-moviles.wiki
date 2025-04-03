@@ -7,7 +7,9 @@
 [Acuerdos de equipo](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ricos_uniandes_edu_co/Efb3JKack55CvB3UHbrQzhoBDgxbaRCQGO-ZujAk4je89A?e=n7o1pT)
 
 ## Wireframe - Figma
-https://www.figma.com/team_invite/redeem/pywvuP86tsyc1lxUlw0gjf
+
+[Proyecto Figma](https://www.figma.com/team_invite/redeem/pywvuP86tsyc1lxUlw0gjf)  
+[Prototipo navegable](https://www.figma.com/proto/ObR5JzFvHiTwAlLEFK8CeC/WireframeAplicaci%C3%B3nAndroid?node-id=0-1&t=t6vxDW4J9MmxkiUb-1)
 
 ## Backlog
 
