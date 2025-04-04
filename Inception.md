@@ -30,3 +30,6 @@ Registro reunión grupal:
 * Resumen de la reunión: Todos los integrantes del grupo estuvieron realizando revisión de la entrega de la semana 2, estuvimos discutiendo los detalles a tener en cuenta para el desarrollo de las historias de usuario. Carlos creó el repositorio, maqueta de la wiki, maqueta del proyecto. Entre todos los integrantes se escogieron las historias de usuario a trabajar y se definió un responsable para completar el detalle de cada una con criterio de aceptación y listado de tareas. También se generó un documento de figma y grupo para trabajar sobre el wireframe en el mismo archivo. Adicionalmente, se completó el registro y contrato del equipo en Coursera. Se acordó realizar una última reunión esta semana el sábado en la mañana a las 09:00AM para consolidar el avance de la entrega y enviarlo. 
 
 ## Semana 2
+Registro reunión grupal:
+* Fecha y hora: Abril 3 de 2025 08:00PM - 10:00PM
+* Resumen de la reunión: Con respecto a la retroalimentación recibida a partir de la entrega preliminar realizada en la semana anterior, se realizó la estimación de todas las tareas, también se realizó la asignación de cada una de las tareas a cada uno de los integrantes. Se hizo Ajustes en el tablero del proyecto y wiki del repositorio para qué quedará evidencia de los acuerdos de equipo. 
