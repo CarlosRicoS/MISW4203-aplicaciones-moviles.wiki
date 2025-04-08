@@ -2,6 +2,12 @@
 
 ## Semana 1
 Registro reunión grupal:
-    Fecha y hora: Abril 07 de 2025 08:00PM - 10:00PM
+    Fecha y hora: Abril 07 de 2025 08:00PM - 10:00PM  
+
+Realizamos ceremonia de retrospectiva y obtenemos el siguiente resultado.  
+[Resultado retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/ha_ramirezg1_uniandes_edu_co/Efmovr8KCZFJin2VQrYPi-wBDMmXGKdB_8qlhU_cE-sfXg?e=J2Gf3g)  
+
+Adicionalmente generamos el siguiente sprint backlog por medio de la planeación del sprint 1.  
+[Sprint 1 backlog](https://github.com/users/CarlosRicoS/projects/4/views/3)  
 
 ## Semana 2
