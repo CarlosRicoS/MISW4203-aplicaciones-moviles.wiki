@@ -11,3 +11,9 @@ Adicionalmente generamos el siguiente sprint backlog por medio de la planeación
 [Sprint 1 backlog](https://github.com/users/CarlosRicoS/projects/4/views/3)  
 
 ## Semana 2
+
+## Estrategia de prueba - Sprint 1
+
+### Objetivo
+
+Validar que la aplicación implementa correctamente las historias de usuario definidas para el sprint 1, garantizando estabilidad en dispositivos Android (desde versión Lollipop ) mediante pruebas E2E manuales y automatizadas, con reporte de resultados y seguimiento de errores. Se generará un inventario de artefactos de prueba
