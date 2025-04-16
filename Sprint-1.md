@@ -15,7 +15,7 @@ Registro reunión grupal:
 * Fecha y hora: 
 * Resumen de la reunión: 
 
-## Estrategia de prueba - Sprint 1
+## Estrategia de pruebas - Sprint 1
 
 ### Objetivo
 
