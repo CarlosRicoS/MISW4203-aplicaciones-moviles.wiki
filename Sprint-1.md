@@ -1,7 +1,7 @@
 # Sprint 1
 
 ## Semana 1
-Registro reunión grupal:
+Registro reunión grupal:  
     Fecha y hora: Abril 07 de 2025 08:00PM - 10:00PM  
 
 Realizamos ceremonia de retrospectiva y obtenemos el siguiente resultado.  
@@ -11,9 +11,14 @@ Adicionalmente generamos el siguiente sprint backlog por medio de la planeación
 [Sprint 1 backlog](https://github.com/users/CarlosRicoS/projects/4/views/3)  
 
 ## Semana 2
-Registro reunión grupal:
-* Fecha y hora: 
-* Resumen de la reunión: 
+Registro reunión grupal:  
+**Fecha y hora**: Abril 21 de 2025 08:00PM - 10:00PM  
+**Resumen de la reunión**: 
+
+- Definimos las tareas a trabajar durante la 2da semana del sprint.
+- Definimos la estrategia con la que continuaríamos trabajando las UI (archivos .XML).
+- Definimos estrategias de arquitectura para la transferencia de datos desde las diferentes fuentes (API, SqLite o Caché) hacia la vista.
+- De acuerdo con la sesión de dudas, quedó estipulado que solo se realizarán pruebas E2E y manuales.
 
 ## Estrategia de pruebas - Sprint 1
 
