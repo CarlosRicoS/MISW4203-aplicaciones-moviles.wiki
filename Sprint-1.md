@@ -1,6 +1,6 @@
 # Sprint 1
 
-## Semana 1
+## Semana 3
 Registro reunión grupal:  
 **Fecha y hora**: Abril 07 de 2025 08:00PM - 10:00PM  
 **Resumen de la reunión**: 
@@ -10,7 +10,7 @@ Registro reunión grupal:
 - Adicionalmente generamos el siguiente sprint backlog por medio de la planeación del sprint 1.  
 [Sprint 1 backlog](https://github.com/users/CarlosRicoS/projects/4/views/3)  
 
-## Semana 2
+## Semana 4
 Registro reunión grupal:  
 **Fecha y hora**: Abril 21 de 2025 08:00PM - 10:00PM  
 **Resumen de la reunión**: 
