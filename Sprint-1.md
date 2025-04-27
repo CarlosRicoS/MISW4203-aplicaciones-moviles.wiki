@@ -34,7 +34,7 @@ Validar que la aplicación implementa correctamente las historias de usuario def
 
 - [No se muestra un spinner de carga al acceder a los detalles de un álbum](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/62)
 - [La opción de búsqueda permanece visible incluso cuando no se está mostrando un listado de álbumes](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/63)
-- []()
+- [El ícono de hamburguesa se muestra en pantallas donde debería aparecer una flecha de retorno](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/64)
 
 ### Evidencias Pruebas automatizadas E2E
 
