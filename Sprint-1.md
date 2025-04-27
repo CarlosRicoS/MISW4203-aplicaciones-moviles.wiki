@@ -40,4 +40,10 @@ Validar que la aplicación implementa correctamente las historias de usuario def
 
 ### Evidencias Pruebas manuales
 
+- [HU01](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)
 
+![HU01](https://github.com/user-attachments/assets/e5c4db53-f682-4a5e-b2ab-bf67154cc551)
+
+- [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02)
+
+![HU02](https://github.com/user-attachments/assets/e85b0557-7cc3-42d6-8d9c-7c689ef82113)
