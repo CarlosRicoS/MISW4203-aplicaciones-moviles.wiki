@@ -26,9 +26,17 @@ Registro reunión grupal:
 
 Validar que la aplicación implementa correctamente las historias de usuario definidas para el sprint 1, garantizando estabilidad en dispositivos Android (desde versión Lollipop ) mediante pruebas E2E manuales y automatizadas, con reporte de resultados y seguimiento de errores.
 
+Las HU que se probaron son:
+
+- [HU01 - Consultar catálogo de álbumes](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)
+- [HU02 - Consultar la información detallada de un álbum](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02)
+
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ricos_uniandes_edu_co/EZL-u6dao0pDplDpfvEj9wEBaJdy7REKtFHlX3xT_GVCOw?e=6QjaSV)
 
 ## Resultado pruebas Sprint 1
+
+Para la `HU01` se ejecutan dos sets de pruebas automatizadas E2E exitosas y para la `HU02` se ejecutan 3 sets de pruebas.
+Se realizaron pruebas manuales para toda la aplicación y se logran evidenciar los siguientes Bugs.
 
 ### Bugs encontrados
 
