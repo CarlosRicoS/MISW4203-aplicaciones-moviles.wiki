@@ -30,8 +30,12 @@ Validar que la aplicación implementa correctamente las historias de usuario def
 
 ## Resultado pruebas Sprint 1
 
-### Pruebas automatizadas
+### Bugs encontrados
 
-### Pruebas manuales
+- [No se muestra un spinner carga al acceder a los detalles de un Album](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/62)
+
+### Evidencias Pruebas automatizadas
+
+### Evidencias Pruebas manuales
 
 
