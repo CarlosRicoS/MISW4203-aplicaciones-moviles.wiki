@@ -28,3 +28,10 @@ Validar que la aplicación implementa correctamente las historias de usuario def
 
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ricos_uniandes_edu_co/EZL-u6dao0pDplDpfvEj9wEBaJdy7REKtFHlX3xT_GVCOw?e=6QjaSV)
 
+## Resultado pruebas Sprint 1
+
+### Pruebas automatizadas
+
+### Pruebas manuales
+
+
