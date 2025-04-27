@@ -20,6 +20,10 @@ Registro reunión grupal:
 - Definimos estrategias de arquitectura para la transferencia de datos desde las diferentes fuentes (API, SqLite o Caché) hacia la vista.
 - De acuerdo con la sesión de dudas, quedó estipulado que solo se realizarán pruebas E2E y manuales.
 
+## Arquitectura aplicación
+
+[Arquitectura](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/Arquitectura-de-la-aplicaci%C3%B3n)
+
 ## Estrategia de pruebas - Sprint 1
 
 ### Objetivo
