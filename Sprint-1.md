@@ -38,6 +38,14 @@ Validar que la aplicación implementa correctamente las historias de usuario def
 
 ### Evidencias Pruebas automatizadas E2E
 
+- [HU01](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)
+
+![Screenshot from 2025-04-27 10-11-09](https://github.com/user-attachments/assets/60457a29-7607-4c7b-8110-03f40568bd5b)
+
+- [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02)
+
+![Screenshot from 2025-04-27 10-12-11](https://github.com/user-attachments/assets/47f81861-499d-49ff-ba93-a9df8b5f6755)
+
 ### Evidencias Pruebas manuales
 
 - [HU01](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)
