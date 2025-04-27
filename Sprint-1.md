@@ -34,7 +34,7 @@ Validar que la aplicación implementa correctamente las historias de usuario def
 
 - [No se muestra un spinner carga al acceder a los detalles de un Album](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/62)
 
-### Evidencias Pruebas automatizadas
+### Evidencias Pruebas automatizadas E2E
 
 ### Evidencias Pruebas manuales
 
