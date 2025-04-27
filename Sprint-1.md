@@ -39,7 +39,7 @@ Las HU que se probaron son:
 
 ## Resultado pruebas Sprint 1
 
-Para la `HU01` se ejecutan dos sets de pruebas automatizadas E2E exitosas y para la `HU02` se ejecutan 3 sets de pruebas.
+Para la `HU01` se ejecutan dos sets de pruebas automatizadas E2E exitosas y para la `HU02` se ejecutan 3 sets de pruebas exitosas.
 Se realizaron pruebas manuales para toda la aplicación y se logran evidenciar los siguientes Bugs.
 
 ### Bugs encontrados
