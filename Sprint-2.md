@@ -11,6 +11,12 @@ Registro reunión grupal:
 [Sprint 2 backlog](https://github.com/users/CarlosRicoS/projects/4/views/3?filterQuery=iteration%3A%22Sprint+2%22)  
 
 ## Semana 6
+Registro reunión grupal:  
+**Fecha y hora**: Mayo 05 de 2025 08:00PM - 10:00PM  
+**Resumen de la reunión**: 
+- Realizamos revisión de las tareas pendientes de implementación.
+- Definimos estrategia para implementar optimización de la aplicación y cómo vamos a realizar el registro en la wiki.
+- Distribuimos tareas para completar la entrega de este sprint.
 
 ## Gráfica velocidad sprint 1
 
