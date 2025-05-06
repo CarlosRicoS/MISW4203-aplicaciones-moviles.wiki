@@ -24,6 +24,12 @@ Registro reunión grupal:
 
 **Reflexión**: A pesar de que terminamos varias tareas durante la primer semana del sprint, nos hizo falta actualizar el board, en parte porque estabamos esperando a completar algunas pruebas automatizadas. Sin embargo, tenemos como compromiso para este sprint, mejorar el manejo del tablero para obtener una medición más precisa de la velocidad del equipo.
 
+## Optimizaciones
+
+| Nombre | Solucionado por | Pull Request |
+| --- | --- | --- |
+|  |  |  |
+
 ## Arquitectura aplicación
 
 ## Estrategia de pruebas - Sprint 2
