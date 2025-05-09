@@ -1,3 +1,27 @@
+# Sprint 2
+
+## Diagrama de componentes
+- ID: VC-02
+- Vista: Funcional
+- Modelo: Componentes
+- Convención: UML
+
+
+## Diagrama de paquetes
+- ID: VD-02
+- Vista: Desarrollo
+- Modelo: Paquetes
+- Convención: UML
+
+
+## Diagrama de clases
+- ID: VI-02
+- Vista: Información
+- Modelo: Clases
+- Convención: UML
+
+# Sprint 1
+
 ## Diagrama de componentes
 - ID: VC-01
 - Vista: Funcional
