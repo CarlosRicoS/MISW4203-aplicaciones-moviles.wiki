@@ -5,6 +5,7 @@
 - Vista: Funcional
 - Modelo: Componentes
 - Convención: UML
+![VinylsArchitectureAndroidApp - ComponentsDiagram (1)](https://github.com/user-attachments/assets/035a2ab1-b4ab-4540-8080-9062baa2f439)
 
 
 ## Diagrama de paquetes
@@ -12,13 +13,14 @@
 - Vista: Desarrollo
 - Modelo: Paquetes
 - Convención: UML
-
+![VinylsArchitectureAndroidApp - PackageDiagram (1)](https://github.com/user-attachments/assets/85695f1c-af6c-402d-a505-6fcf6bad538c)
 
 ## Diagrama de clases
 - ID: VI-02
 - Vista: Información
 - Modelo: Clases
 - Convención: UML
+![VinylsArchitectureAndroidApp - ClassesDiagram (2)](https://github.com/user-attachments/assets/aa976bb9-d7e2-4ad7-9c1b-c69c47cf133f)
 
 # Sprint 1
 
