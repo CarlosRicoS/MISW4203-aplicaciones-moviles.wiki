@@ -32,6 +32,8 @@ Registro reunión grupal:
 
 ## Arquitectura aplicación
 
+[Arquitectura Sprint 2](Arquitectura-de-la-aplicación#sprint-2)
+
 ## Estrategia de pruebas - Sprint 2
 
 ### Objetivo
