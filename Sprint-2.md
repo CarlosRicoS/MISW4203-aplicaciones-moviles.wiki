@@ -28,7 +28,16 @@ Registro reunión grupal:
 
 | Nombre | Solucionado por | Pull Request |
 | --- | --- | --- |
-|  |  |  |
+| Micro-optimización: Eliminar imports redundantes | Angel Henao | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/79)  |
+| Micro-optimización: Unnecesary parent layout | Hernan Jimenez | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/82)  |
+| Micro-optimización: KSP instead of Kapt | Hector Ramirez | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/84)  |
+| Micro-optimización: Implementar cache para imagenes con Glidle | Hector Ramirez | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/85)  |
+| Micro-optimización: Weak references on adapters data | Hernan Jimenez | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/89)  |
+| Micro-optimización: Unused resources | Carlos Rico | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/83)  |
+| Micro-optimización: Overdrawing  | Hector Ramirez | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/81)  |
+| Micro-optimización: Invalidating All Recycler view data | Hernan Jimenez | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/80)  |
+| Micro-optimización: Eliminar imports innecesarios | Angel Henao | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/80)  |
+| Micro-optimización: Implementar cache with Sqlite y Room | Carlos Rico | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/78)  |
 
 ## Arquitectura aplicación
 
