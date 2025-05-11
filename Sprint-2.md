@@ -62,4 +62,22 @@ Registro reunión grupal:
 - ListPerformerTest [HU03](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03) <img width="1237" alt="image" src="https://github.com/user-attachments/assets/b60c9e7d-cbef-4cb3-aba1-ac0d6423b4cf" />
 
 ### Evidencias Pruebas manuales
-**TODO**
+- [HU01](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)
+
+![HU01](https://github.com/user-attachments/assets/e5c4db53-f682-4a5e-b2ab-bf67154cc551)
+
+- [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02)
+
+![HU02](https://github.com/user-attachments/assets/e85b0557-7cc3-42d6-8d9c-7c689ef82113)
+
+- [HU03](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03)
+
+![list artists](https://github.com/user-attachments/assets/a89b7f51-f1f3-4d07-a46c-297ababd6e87)
+
+- [HU04](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04)
+
+![artist details](https://github.com/user-attachments/assets/8cd01d59-b525-4a6c-a204-3a66d07457af)
+
+- [HU05](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05)
+
+![HU05](https://github.com/user-attachments/assets/9caff52c-3a9f-4928-947f-4bef30e218a4)
