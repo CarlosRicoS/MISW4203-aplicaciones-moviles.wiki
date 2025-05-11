@@ -57,7 +57,7 @@ Registro reunión grupal:
 ### Evidencias Pruebas automatizadas E2E
 - DetailedPerformerTest
 <img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
-- DetailedALbumTest
+- DetailedAlbumTest
 <img width="1236" alt="image" src="https://github.com/user-attachments/assets/df154d3d-e875-4246-b82f-77e452d00891" />
 - ListAlbumTest
 <img width="1242" alt="image" src="https://github.com/user-attachments/assets/a84c7a9b-4b2b-4ae2-9931-8a3d22b11c08" />
