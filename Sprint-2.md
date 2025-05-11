@@ -52,6 +52,16 @@ Registro reunión grupal:
 ### Bugs encontrados
 **TODO**
 ### Evidencias Pruebas automatizadas E2E
-**TODO**
+- DetailedPerformerTest
+<img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
+- DetailedALbumTest
+<img width="1236" alt="image" src="https://github.com/user-attachments/assets/df154d3d-e875-4246-b82f-77e452d00891" />
+- ListAlbumTest
+<img width="1242" alt="image" src="https://github.com/user-attachments/assets/a84c7a9b-4b2b-4ae2-9931-8a3d22b11c08" />
+- ListCollectorTest
+<img width="1242" alt="image" src="https://github.com/user-attachments/assets/8d8d28fd-64de-4f11-a55f-cfbfaf9ba531" />
+- ListPerformerTest
+<img width="1237" alt="image" src="https://github.com/user-attachments/assets/b60c9e7d-cbef-4cb3-aba1-ac0d6423b4cf" />
+
 ### Evidencias Pruebas manuales
 **TODO**
