@@ -50,7 +50,10 @@ Registro reunión grupal:
 ## Resultado pruebas Sprint 2
 **TODO**
 ### Bugs encontrados
-**TODO**
+- [Al cambiar al tema oscuro, las opciones del menú no se muestran con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/92)
+- [Al cambiar al tema oscuro, el texto del listado de álbumes no se muestra con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/93)
+- [Al cambiar al tema oscuro, el texto del listado de coleccionistas no se muestra con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/94)
+- [Al cambiar al tema oscuro, el texto del listado de artistas no se muestra con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/95)
 ### Evidencias Pruebas automatizadas E2E
 - DetailedPerformerTest
 <img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
