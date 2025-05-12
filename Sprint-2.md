@@ -46,14 +46,15 @@ Registro reunión grupal:
 ## Estrategia de pruebas - Sprint 2
 
 ### Objetivo
-**TODO**
-## Resultado pruebas Sprint 2
-**TODO**
-### Bugs encontrados
-- [Al cambiar al tema oscuro, las opciones del menú no se muestran con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/92)
-- [Al cambiar al tema oscuro, el texto del listado de álbumes no se muestra con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/93)
-- [Al cambiar al tema oscuro, el texto del listado de coleccionistas no se muestra con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/94)
-- [Al cambiar al tema oscuro, el texto del listado de artistas no se muestra con el color esperado](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/95)
+Validar que la aplicación implementa correctamente las historias de usuario definidas para el sprint 2, garantizando estabilidad y mejor desempeño en dispositivos Android (desde versión Lollipop ) mediante pruebas E2E manuales y automatizadas, con reporte de resultados y seguimiento de errores.
+
+Las HU que se probaron son:
+
+- [HU03 - Consultar el listado de artistas](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03)
+- [HU04 - Consultar la información detallada de un artista](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04)
+- [HU05 - Consultar listado de coleccionistas](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05)
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ha_ramirezg1_uniandes_edu_co/EcemOU4l1tNEt9o9MQpQgwoBK5FoTWFXvBp7ffXh52KqAg?e=m4TvW6)
+
 ### Evidencias Pruebas automatizadas E2E
 - DetailedPerformerTest [HU04](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04) <img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
 - DetailedAlbumTest [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02) <img width="1236" alt="image" src="https://github.com/user-attachments/assets/df154d3d-e875-4246-b82f-77e452d00891" />
