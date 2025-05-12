@@ -56,6 +56,57 @@ Las HU que se probaron son:
 
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ha_ramirezg1_uniandes_edu_co/EcemOU4l1tNEt9o9MQpQgwoBK5FoTWFXvBp7ffXh52KqAg?e=m4TvW6)
 
+### Perfilamiento de Desempeño
+
+Para llevar a cabo el perfilamiento de desempeño, utilizamos los siguientes dispositivos físicos:
+
+- Xiaomi POCO F2 Pro  
+- Samsung S20 FE  
+- Vivo Y16
+
+
+**Memoria RAM**
+
+Para comparar el uso de memoria RAM entre la versión 1.0 y la versión 2.0 de la aplicación, ejecutamos una serie de pasos idénticos en ambas versiones. Las acciones realizadas fueron las siguientes:
+
+1. Iniciar la aplicación y esperar la carga completa del listado de álbumes.  
+2. Realizar scroll hasta el final de la lista y volver a la parte superior.  
+3. Abrir los detalles del primer álbum y navegar por sus tres pestañas.  
+4. Regresar al listado de álbumes.  
+5. Repetir los pasos 3 y 4 para dos álbumes adicionales.
+
+Los resultados obtenidos fueron:
+
+- Reducción en el consumo de memoria RAM en la versión optimizada.  
+- Menor cantidad de objetos asignados en memoria en la versión 2.0.  
+- Mayor fluidez en la interfaz gráfica y tiempos de carga reducidos gracias al uso de caché.
+
+A continuación, se presentan capturas de pantalla que muestran el uso de memoria durante los pasos descritos anteriormente, para cada uno de los dispositivos utilizados:
+
+- Xiaomi POCO F2 Pro - Versión 1.0  
+  ![Memory V1 0 - Poco F2](https://github.com/user-attachments/assets/d1f5ab42-168f-4fe3-8301-78937debc227)
+
+- Xiaomi POCO F2 Pro - Versión 2.0  
+  ![Memory V2 0 - Poco F2](https://github.com/user-attachments/assets/16c3e2ae-59c8-4f38-8db7-2dd0ce97c8a1)
+
+- Samsung S20 - Versión 1.0  
+  ![s20_v1](https://github.com/user-attachments/assets/a5b00c79-aa32-45c4-9020-32b73b8f11a7)
+
+- Samsung S20 - Versión 2.0  
+  ![s20_v2](https://github.com/user-attachments/assets/9670d81e-518b-4dc3-b95c-7bd46f8e3f91)
+
+- Vivo Y16 - Versión 1.0  
+  ![vivo_v1](https://github.com/user-attachments/assets/4313d4ff-0633-4894-83b2-8936892c5cf8)
+
+- Vivo Y16 - Versión 2.0  
+  ![vivo_v2](https://github.com/user-attachments/assets/d1e19551-6d17-4b06-a166-5a0b411cfde6)
+
+
+**Peticiones de Red**
+
+Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las pruebas realizadas pueden verse [aquí](https://www.youtube.com/watch?v=A1p20xmgz-c).
+
+
 ### Evidencias Pruebas automatizadas E2E
 - DetailedPerformerTest [HU04](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04) <img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
 - DetailedAlbumTest [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02) <img width="1236" alt="image" src="https://github.com/user-attachments/assets/df154d3d-e875-4246-b82f-77e452d00891" />
