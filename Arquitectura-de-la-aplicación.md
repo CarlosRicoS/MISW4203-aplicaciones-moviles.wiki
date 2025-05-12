@@ -7,6 +7,7 @@
 - Convención: UML
 ![VinylsArchitectureAndroidApp - ComponentsDiagram (2)](https://github.com/user-attachments/assets/763003af-9e87-4c72-950a-02ed98e6913d)
 
+
 ## Diagrama de paquetes
 - ID: VD-02
 - Vista: Desarrollo
@@ -20,7 +21,7 @@
 - Vista: Información
 - Modelo: Clases
 - Convención: UML
-![VinylsArchitectureAndroidApp - ClassesDiagram (3)](https://github.com/user-attachments/assets/e2d4d3dd-73cb-4ffc-a3c9-3aac95c317e4)
+![VinylsArchitectureAndroidApp - ClassesDiagram (3)](https://github.com/user-attachments/assets/1fb90d36-4d2e-4844-9e6b-70024f6d48ae)
 
 
 # Sprint 1
