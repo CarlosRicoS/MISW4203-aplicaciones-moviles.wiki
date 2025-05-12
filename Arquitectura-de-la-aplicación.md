@@ -21,7 +21,7 @@
 - Vista: Información
 - Modelo: Clases
 - Convención: UML
-![VinylsArchitectureAndroidApp - ClassesDiagram (3)](https://github.com/user-attachments/assets/1fb90d36-4d2e-4844-9e6b-70024f6d48ae)
+![VinylsArchitectureAndroidApp - ClassesDiagram (4)](https://github.com/user-attachments/assets/68b54e05-64d2-4e32-b4eb-6c1ece294dbd)
 
 
 # Sprint 1
