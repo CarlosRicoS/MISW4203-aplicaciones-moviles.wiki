@@ -53,6 +53,7 @@ Las HU que se probaron son:
 - [HU03 - Consultar el listado de artistas](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03)
 - [HU04 - Consultar la información detallada de un artista](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04)
 - [HU05 - Consultar listado de coleccionistas](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05)
+
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ha_ramirezg1_uniandes_edu_co/EcemOU4l1tNEt9o9MQpQgwoBK5FoTWFXvBp7ffXh52KqAg?e=m4TvW6)
 
 ### Evidencias Pruebas automatizadas E2E
