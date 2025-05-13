@@ -16,6 +16,12 @@ Registro reunión grupal:
 
 **Reflexión**:
 
+## Optimizaciones
+
+| Nombre | Solucionado por | Pull Request |
+| --- | --- | --- |
+|  |  |  |
+
 ## Arquitectura aplicación
 
 [Arquitectura Sprint 3](Arquitectura-de-la-aplicación#sprint-3)
