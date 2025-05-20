@@ -114,11 +114,15 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 
 
 ### Evidencias Pruebas automatizadas E2E
-- DetailedPerformerTest [HU04](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04) <img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
-- DetailedAlbumTest [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02) <img width="1236" alt="image" src="https://github.com/user-attachments/assets/df154d3d-e875-4246-b82f-77e452d00891" />
 - ListAlbumTest [HU01](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01) <img width="1242" alt="image" src="https://github.com/user-attachments/assets/a84c7a9b-4b2b-4ae2-9931-8a3d22b11c08" />
-- ListCollectorTest [HU05](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05) <img width="1242" alt="image" src="https://github.com/user-attachments/assets/8d8d28fd-64de-4f11-a55f-cfbfaf9ba531" />
+- DetailedAlbumTest [HU02](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02) <img width="1236" alt="image" src="https://github.com/user-attachments/assets/df154d3d-e875-4246-b82f-77e452d00891" />
 - ListPerformerTest [HU03](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03) <img width="1237" alt="image" src="https://github.com/user-attachments/assets/b60c9e7d-cbef-4cb3-aba1-ac0d6423b4cf" />
+- DetailedPerformerTest [HU04](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04) <img width="1234" alt="image" src="https://github.com/user-attachments/assets/e7ad972f-3a50-4d6d-89dc-101ff6eab6a5" />
+- ListCollectorTest [HU05](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05) <img width="1242" alt="image" src="https://github.com/user-attachments/assets/8d8d28fd-64de-4f11-a55f-cfbfaf9ba531" />
+- CollectorDetailTest [HU06](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU06) <img width="1231" alt="image" src="https://github.com/user-attachments/assets/f39d2518-6bae-4e09-b454-5a7043acbd58" />
+- NewAlbumTest [HU07](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07) <img width="1238" alt="image" src="https://github.com/user-attachments/assets/8d38d5e9-318d-4e1a-a1fa-f2bcc0fe54e7" />
+- DetailedAlbumTest::addCommentTest [HU09](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09) <img width="1238" alt="image" src="https://github.com/user-attachments/assets/3327954a-1ed7-45cb-afad-370f838e9ed2" />
+
 
 ### Evidencias Pruebas manuales
 - [HU01](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)
