@@ -14,7 +14,12 @@
 ## Semana 8
 
 Registro reunión grupal:  
-**Fecha y hora**:
+**Fecha y hora**: Mayo 19 de 2025 08:00PM - 10:00PM  
+**Resumen de la reunión**: 
+- Revisamos estado del board del proyecto.
+- Realizamos definición de las tareas pendientes para el entregable del sprint 3.
+- Distribuimos tareas faltantes entre los integrantes del equipo.
+- Establecimos fecha dentro de la semana para consolidar la entrega.
 
 ## Gráfica velocidad sprint 2
 
