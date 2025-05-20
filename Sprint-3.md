@@ -60,7 +60,7 @@ Las HU que se probaron son:
 - [HU07 - Crear un álbum](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)
 - [HU09 - Comentar un álbum](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
 
-[Estrategia de pruebas]()
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/c_ricos_uniandes_edu_co/Documents/Aplicaiones%20m%C3%B3viles/Estrategia%20Pruebas%20Sprint%203.docx?d=w7d03ea43be48483787c9f0cf88ef31e0&csf=1&web=1&e=WX5k4g)
 
 ### Perfilamiento de Desempeño
 
