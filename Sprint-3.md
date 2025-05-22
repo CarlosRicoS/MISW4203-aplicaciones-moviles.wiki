@@ -151,3 +151,20 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 
 - [HU09](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
 
+## Pruebas de reconocimiento
+
+### Pruebas aleatorias tipo Monkey.
+
+Se realiza ejecución de las pruebas aleatorias de reconocimiento utilizando la herramienta Monkey con el **SEED  123456789** por medio del siguiente comando:
+
+```shell
+adb shell monkey -p co.edu.uniandes.miso.vinilos --pct-syskeys 0 --pct-motion 0 --pct-anyevent 0 --pct-flip 0 --pct-pinchzoom 0 --pct-rotation 1 --throttle 200 -s 123456789 -v 100000 > monkey_stdout.log 2> monkey_stderr.log
+```
+
+Se obtienen como resultados los siguientes logs:
+  - [Monkey logs]()
+  - [Monkey error logs]()
+
+### Pruebas de exploración sistemática con TestLab Robo - Firebase.
+
+
