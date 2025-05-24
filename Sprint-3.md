@@ -45,6 +45,15 @@ Registro reunión grupal:
 | Micro-optimización: Eliminar imports innecesarios | Angel Henao | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/80)  |
 | Micro-optimización: Implementar cache with Sqlite y Room | Carlos Rico | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/78)  |
 
+La tabla anterior muestra todas las optimizaciones realizadas en la aplicación con el objetivo de mejorar el rendimiento, reducir el consumo de memoria RAM y prevenir la aparición de ANRs.
+
+Durante la tercera iteración, uno de los compromisos establecidos en la retrospectiva fue ejecutar de manera continua el análisis de código estático y corregir todos los posibles problemas detectados antes de integrar los cambios al repositorio. De esta forma, evitamos reintroducir errores que ya habían sido previamente solucionados.
+
+A continuación, se presenta una captura de pantalla con los resultados obtenidos mediante LINT, donde se puede observar que no se han identificado nuevos problemas de rendimiento ni de accesibilidad. Los únicos dos issues reportados corresponden a los ya listados anteriormente, y en los issues asociados se explica la razón por la cual no han podido ser resueltos.
+
+![image](https://github.com/user-attachments/assets/b87a6eb4-714f-45ec-a8d1-a2bad3592de7)
+
+
 ## Arquitectura aplicación
 
 [Arquitectura Sprint 3](Arquitectura-de-la-aplicación#sprint-3)
