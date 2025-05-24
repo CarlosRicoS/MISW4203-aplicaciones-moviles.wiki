@@ -299,7 +299,23 @@ Con el proposito de realizar una cobertura de la segmentación, teninedo en cuen
     ![image](https://github.com/user-attachments/assets/d200b7fb-db60-44ee-aa11-7a5c6682df16)
   - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/Eg3t1Mzktj9NnFbS_TfasbcBW98t4Ivy1Ziv3bqat_A3dg?e=5hbc2H)
 
-### Listado de bugs reportados
+## Listado de bugs reportados relacionados con accesibilidad
 
-- [Accesibilidad / Text Contrast para TextInputLayout > TextInputEditText - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/133)
-- [Accesibilidad / Editable Item Label para TextInputLayout > AutoCompleteTextView](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/134)
+| Nombre | Estado | Link |
+| --- | --- | --- |
+| Al cambiar al tema oscuro, las opciones del menú no se muestran con el color esperado | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/92)  |
+| Al cambiar al tema oscuro, el texto del listado de álbumes no se muestra con el color esperado | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/93)  |
+| Al cambiar al tema oscuro, el texto del listado de coleccionistas no se muestra con el color esperado | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/94)  |
+| Al cambiar al tema oscuro, el texto del listado de artistas no se muestra con el color esperado | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/95)  |
+| Ajuste Accesibilidad para el menú | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/102)  |
+| Ajuste Accesibilidad para el listado de álbumes - tema claro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/103)  |
+| Ajuste Accesibilidad para comentarios de álbum - tema claro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/104)  |
+| Ajuste Accesibilidad para el listado de coleccionistas - tema claro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/105)  |
+| Ajuste Accesibilidad para el listado de artistas - tema claro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/106)  |
+| Ajuste Accesibilidad para el listado de artistas - tema oscuro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/107)  |
+| Ajuste Accesibilidad para detalles generales de álbum - tema oscuro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/108)  |
+| Ajuste Accesibilidad para detalles artista - tema oscuro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/109)  |
+| Ajuste Accesibilidad para comentarios de álbum - tema oscuro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/110)  |
+| Ajuste Accesibilidad para el listado de coleccionistas - tema oscuro | Solucionado | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/111)  |
+| Accesibilidad / Text Contrast para TextInputLayout > TextInputEditText - Tema Claro | Pendiente | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/133)  |
+| Accesibilidad / Editable Item Label para TextInputLayout > AutoCompleteTextView | Pendiente | [Link](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/134)  |
