@@ -224,6 +224,8 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 
 ![HU09-Oscuro](https://github.com/user-attachments/assets/739fb33b-d5f0-4bd2-a855-fa26180b0a79)
 
+Durante la ejecución de las pruebas de accesibilidad, se identificaron varios errores, principalmente al cambiar entre los temas claro y oscuro. La mayoría de estos problemas fueron solucionados durante el sprint; sin embargo, como se muestra en las evidencias, hubo dos que no pudieron resolverse y que aún permanecen en el backlog del proyecto. Para más detalles sobre los errores detectados, por favor consulte el listado al final de este documento.
+
 ### Pruebas aleatorias tipo Monkey.
 
 Se realiza ejecución de las pruebas aleatorias de reconocimiento utilizando la herramienta Monkey con el **SEED  123456789** por medio del siguiente comando:
@@ -250,7 +252,7 @@ Se obtienen como resultados los siguientes logs:
   - [Monkey error logs](https://uniandes-my.sharepoint.com/:u:/g/personal/c_ricos_uniandes_edu_co/EaTRyrzf9z9EhFNZS9c36QwBFbsPfwJf658vv939kn_1ww?e=JrNVsP)
   - [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/c_ricos_uniandes_edu_co/Ebg4oIkobfBBktKCcmWGuNsBADA0kRUg14XYgX9wh8S5Vw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vbLcNk)
 
-### Pruebas de exploración sistemática con TestLab Robo - Firebase.
+### Pruebas de exploración sistemática con TestLab Robo - Firebase
 
 Con el proposito de realizar una cobertura de la segmentación, teninedo en cuenta diferentes versiones de API, tamaños de pantalla y fabricantes, se realizan pruebas de exploración sistemática en los siguientes dispositivos:
 
@@ -296,3 +298,8 @@ Con el proposito de realizar una cobertura de la segmentación, teninedo en cuen
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/d200b7fb-db60-44ee-aa11-7a5c6682df16)
   - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/Eg3t1Mzktj9NnFbS_TfasbcBW98t4Ivy1Ziv3bqat_A3dg?e=5hbc2H)
+
+### Listado de bugs reportados
+
+- [Accesibilidad / Text Contrast para TextInputLayout > TextInputEditText - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/133)
+- [Accesibilidad / Editable Item Label para TextInputLayout > AutoCompleteTextView](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/issues/134)
