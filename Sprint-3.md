@@ -236,8 +236,9 @@ adb pull /sdcard/monkey_test.mp4
 ```
 
 Se obtienen como resultados los siguientes logs:
-  - [Monkey logs]()
-  - [Monkey error logs]()
+  - [Monkey logs](https://uniandes-my.sharepoint.com/:u:/g/personal/c_ricos_uniandes_edu_co/ERkAmEyWjE1Em13mYO59qpIBOzVAdSfwLL0RwqhCssjujA?e=gJtnru)
+  - [Monkey error logs](https://uniandes-my.sharepoint.com/:u:/g/personal/c_ricos_uniandes_edu_co/EaTRyrzf9z9EhFNZS9c36QwBFbsPfwJf658vv939kn_1ww?e=JrNVsP)
+  - [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/c_ricos_uniandes_edu_co/Ebg4oIkobfBBktKCcmWGuNsBADA0kRUg14XYgX9wh8S5Vw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vbLcNk)
 
 ### Pruebas de exploración sistemática con TestLab Robo - Firebase.
 
