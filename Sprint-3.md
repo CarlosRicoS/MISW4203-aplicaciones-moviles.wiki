@@ -219,7 +219,20 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 Se realiza ejecución de las pruebas aleatorias de reconocimiento utilizando la herramienta Monkey con el **SEED  123456789** por medio del siguiente comando:
 
 ```shell
-adb shell monkey -p co.edu.uniandes.miso.vinilos --pct-syskeys 0 --pct-motion 0 --pct-anyevent 0 --pct-flip 0 --pct-pinchzoom 0 --pct-rotation 1 --throttle 200 -s 123456789 -v 100000 > monkey_stdout.log 2> monkey_stderr.log
+# Start screen recording and store its PID
+adb shell screenrecord /sdcard/monkey_test.mp4 &
+
+# Run Monkey
+adb shell monkey -p co.edu.uniandes.miso.vinilos --pct-syskeys 0 --pct-motion 0 --pct-anyevent 0 --pct-flip 0 --pct-pinchzoom 0 --pct-rotation 1 --throttle 200 -s 123456789 -v 100000 > monkey_stdout.log 2> monkey_stderr.log;
+
+# Stop screen recording gracefully by sending SIGINT (signal 2) to all screenrecord processes
+adb shell pkill -2 screenrecord
+
+# Wait a short while to allow screenrecord to finalize the MP4 file
+sleep 2
+
+# Pull the recorded video from the device
+adb pull /sdcard/monkey_test.mp4
 ```
 
 Se obtienen como resultados los siguientes logs:
