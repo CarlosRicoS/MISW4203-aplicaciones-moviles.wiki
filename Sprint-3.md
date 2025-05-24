@@ -145,11 +145,12 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 
 ![HU05](https://github.com/user-attachments/assets/9caff52c-3a9f-4928-947f-4bef30e218a4)
 
-- [HU06](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU06)
+- [HU06](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU06)![HU06](https://github.com/user-attachments/assets/957e8711-3005-4d76-916b-88ddf81f37bf)
 
-- [HU07](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)
+- [HU07](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)![HU07](https://github.com/user-attachments/assets/1161b0c5-c453-42a4-9bae-294022e8fb6f)
 
-- [HU09](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
+- [HU09](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)![HU09](https://github.com/user-attachments/assets/95607c5e-f54f-46d5-a454-74c8bf9a80a1)
+
 
 ### Pruebas de accesibilidad
 
