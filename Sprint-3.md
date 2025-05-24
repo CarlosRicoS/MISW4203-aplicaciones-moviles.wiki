@@ -151,7 +151,25 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 
 - [HU09](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
 
-## Pruebas de reconocimiento
+### Pruebas de accesibilidad
+
+- [HU01 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)![HU01 - Claro](https://github.com/user-attachments/assets/408fc5cc-18f4-491d-9829-ddafea813147)
+- [HU01 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU01)![HU01 - Oscuro](https://github.com/user-attachments/assets/54c65987-4b9c-4a40-8799-f1b3a8326827)
+- [HU02 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02)![HU02 - Claro](https://github.com/user-attachments/assets/2c009573-a4e0-4f18-b22d-6382655792ea)
+- [HU02 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU02)![HU02 - Oscuro](https://github.com/user-attachments/assets/3f0454d9-b5b8-4f1f-bfe2-ef7a57aa1ecb)
+- [HU03 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03)![HU03 - Claro](https://github.com/user-attachments/assets/8b873bcc-25a6-4c7d-9214-3c9767e56609)
+- [HU03 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU03)![HU03 - Oscuro](https://github.com/user-attachments/assets/129fad14-63aa-4f3d-aa67-8090a723e9ab)
+- [HU04 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04)![HU04 - Claro](https://github.com/user-attachments/assets/fbb17db2-8d11-4029-ba85-bff4ae514698)
+- [HU04 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU04)![HU04 - Oscuro](https://github.com/user-attachments/assets/b2b3c51b-2642-4359-982d-1141e3bc6c73)
+- [HU05 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05)![HU05 - Claro](https://github.com/user-attachments/assets/6e80c7ed-1bf6-4460-a25f-859d35a81c13)
+- [HU05 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU05)![HU05 - Oscuro](https://github.com/user-attachments/assets/6ad17606-9bb9-488b-b7b0-6df940913b6b)
+- [HU06 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU06)![HU06 - Claro](https://github.com/user-attachments/assets/1ae33b8a-7355-4e02-a90d-a0e603f4be4b)
+- [HU06 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU06)![HU06 - Oscuro](https://github.com/user-attachments/assets/1f97e717-bc58-4561-8e47-dfbf4f4faae9)
+- [HU07 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)
+- [HU07 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)
+- [HU09 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
+- [HU09 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
+
 
 ### Pruebas aleatorias tipo Monkey.
 
