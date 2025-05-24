@@ -241,7 +241,7 @@ Se obtienen como resultados los siguientes logs:
 
 ### Pruebas de exploración sistemática con TestLab Robo - Firebase.
 
-Se realizaron pruebas de exploración sistemática en los siguientes dispositivos:
+Con el proposito de realizar una cobertura de la segmentación, teninedo en cuenta diferentes versiones de API, tamaños de pantalla y fabricantes, se realizan pruebas de exploración sistemática en los siguientes dispositivos:
 
 ![image](https://github.com/user-attachments/assets/3424fa4a-016a-4c62-9368-c492840ab71d)
 
@@ -250,8 +250,7 @@ Se realizaron pruebas de exploración sistemática en los siguientes dispositivo
     ![image](https://github.com/user-attachments/assets/354781e2-42f5-44fc-ba5e-47b4e4114468)
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/1f960a8a-e0bd-4cf6-a109-232fb8fe575e)
-  - **Evidencias**
-     [Evidencias]()
+  - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/EnOpm57VF-JBn9s3wcahxc0B8msOi6B-DG7IXaP1FuBZWw?e=SszIna)
 
 2. **Medium Tablet, 10.05in/25cm (Arm), virtual, nivel de API 35**
   - **Problemas de la prueba**
@@ -259,35 +258,30 @@ Se realizaron pruebas de exploración sistemática en los siguientes dispositivo
 
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/9b76fce1-83c0-422d-b048-324a1ab6b1c3)
-  - **Evidencias**
-     [Evidencias]()
+  - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/EtZ17kmyMbdCsQn2tyENwu4BNe_5j-FhCk_bTdt9-rd68Q?e=ef7yaN)
 
 3. **Pixel 5, nivel de API 30**
   - **Problemas de la prueba**
     ![image](https://github.com/user-attachments/assets/d82a5627-5629-43c3-bbef-fb7271e0ab41)
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/03af32fd-2103-497b-88a8-068518c29f5a)
-  - **Evidencias**
-     [Evidencias]()
+  - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/EsW0Ug7Wu5VGgyTUGxKUcBoB5eIsO2W3CDzoj_gdMIdvzg?e=MxUYkc)
 
 4. **Medium Phone, 6.4in/16cm (Arm), virtual, nivel de API 35**
   - **Problemas de la prueba**
     ![image](https://github.com/user-attachments/assets/bd0f25ec-d9d3-406f-8b7c-1be917098a55)
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/7289c37a-e06d-4c76-9c8f-e86fb05f3b5a)
-  - **Evidencias**
-     [Evidencias]()
+  - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/EopGnIcnqmJJl7INo5PU3a8B6p0Wf2F07WOWF2BqRz3jtA?e=8eKn1S)
 
 5. **Galaxy A12, nivel de API 31**
   - **Problemas de la prueba**
     ![image](https://github.com/user-attachments/assets/4273a113-2d9a-45dc-af27-fa008e59bb48)
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/062a042e-ce98-4fca-8fad-c1e5e7311d02)
-  - **Evidencias**
-     [Evidencias]()
+  - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/EgtS9v8-4ZZHtQahNLc5gj0BceJYP2Eo3LXbEdtbWfTKvA?e=aXJauZ)
 
 6. **Redmi 6A, nivel de API 27**
   - **Accesibilidad**
     ![image](https://github.com/user-attachments/assets/d200b7fb-db60-44ee-aa11-7a5c6682df16)
-  - **Evidencias**
-     [Evidencias]()
+  - [Evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/Eg3t1Mzktj9NnFbS_TfasbcBW98t4Ivy1Ziv3bqat_A3dg?e=5hbc2H)
