@@ -209,10 +209,20 @@ Para el perfilamiento del uso de red, utilizamos un Xiaomi POCO F2 Pro. Las prue
 ![HU06 - Oscuro](https://github.com/user-attachments/assets/1f97e717-bc58-4561-8e47-dfbf4f4faae9)
 
 - [HU07 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)
+
+![HU07-Claro](https://github.com/user-attachments/assets/411786f8-2bb2-4003-8a43-f32bbb86f834)
+
 - [HU07 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU07)
+
+![HU07-Oscuro](https://github.com/user-attachments/assets/25584df0-d253-4b58-a5fc-390e2567e31a)
+
 - [HU09 - Tema Claro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
+
+![HU09-Claro](https://github.com/user-attachments/assets/06b6fdd4-511d-4ca1-b5db-0117b8a8c0d8)
+
 - [HU09 - Tema Oscuro](https://github.com/CarlosRicoS/MISW4203-aplicaciones-moviles/wiki/HU09)
 
+![HU09-Oscuro](https://github.com/user-attachments/assets/739fb33b-d5f0-4bd2-a855-fa26180b0a79)
 
 ### Pruebas aleatorias tipo Monkey.
 
