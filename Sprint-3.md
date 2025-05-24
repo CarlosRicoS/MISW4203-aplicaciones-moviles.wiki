@@ -241,4 +241,53 @@ Se obtienen como resultados los siguientes logs:
 
 ### Pruebas de exploración sistemática con TestLab Robo - Firebase.
 
+Se realizaron pruebas de exploración sistemática en los siguientes dispositivos:
 
+![image](https://github.com/user-attachments/assets/3424fa4a-016a-4c62-9368-c492840ab71d)
+
+1. **Small Phone, 4.65in/12cm (Arm), virtual, nivel de API 35**
+  - **Problemas de la prueba**
+    ![image](https://github.com/user-attachments/assets/354781e2-42f5-44fc-ba5e-47b4e4114468)
+  - **Accesibilidad**
+    ![image](https://github.com/user-attachments/assets/1f960a8a-e0bd-4cf6-a109-232fb8fe575e)
+  - **Evidencias**
+     [Evidencias]()
+
+2. **Medium Tablet, 10.05in/25cm (Arm), virtual, nivel de API 35**
+  - **Problemas de la prueba**
+    ![image](https://github.com/user-attachments/assets/52206067-b784-4483-919a-b6d6551ede24)
+
+  - **Accesibilidad**
+    ![image](https://github.com/user-attachments/assets/9b76fce1-83c0-422d-b048-324a1ab6b1c3)
+  - **Evidencias**
+     [Evidencias]()
+
+3. **Pixel 5, nivel de API 30**
+  - **Problemas de la prueba**
+    ![image](https://github.com/user-attachments/assets/d82a5627-5629-43c3-bbef-fb7271e0ab41)
+  - **Accesibilidad**
+    ![image](https://github.com/user-attachments/assets/03af32fd-2103-497b-88a8-068518c29f5a)
+  - **Evidencias**
+     [Evidencias]()
+
+4. **Medium Phone, 6.4in/16cm (Arm), virtual, nivel de API 35**
+  - **Problemas de la prueba**
+    ![image](https://github.com/user-attachments/assets/bd0f25ec-d9d3-406f-8b7c-1be917098a55)
+  - **Accesibilidad**
+    ![image](https://github.com/user-attachments/assets/7289c37a-e06d-4c76-9c8f-e86fb05f3b5a)
+  - **Evidencias**
+     [Evidencias]()
+
+5. **Galaxy A12, nivel de API 31**
+  - **Problemas de la prueba**
+    ![image](https://github.com/user-attachments/assets/4273a113-2d9a-45dc-af27-fa008e59bb48)
+  - **Accesibilidad**
+    ![image](https://github.com/user-attachments/assets/062a042e-ce98-4fca-8fad-c1e5e7311d02)
+  - **Evidencias**
+     [Evidencias]()
+
+6. **Redmi 6A, nivel de API 27**
+  - **Accesibilidad**
+    ![image](https://github.com/user-attachments/assets/d200b7fb-db60-44ee-aa11-7a5c6682df16)
+  - **Evidencias**
+     [Evidencias]()
